@@ -1,10 +1,13 @@
 /* Simple Global Reset */
-body {
+body,html {
   margin: 0;
   font-family: sans-serif;
   background-color: #f4f4f9;
   color: #333;
+  height: 100%;
+  font-family: sans-serif;
 }
+
 
 /* Issue #16: Basic Global CSS Reset - Partially addressed here */
 * {
