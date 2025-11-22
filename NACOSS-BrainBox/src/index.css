@@ -9,4 +9,6 @@ body {
 /* Issue #16: Basic Global CSS Reset - Partially addressed here */
 * {
   box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
